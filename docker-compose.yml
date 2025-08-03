@@ -1,0 +1,16 @@
+services:
+  db:
+    container_name: miniHotelContainer
+    image: postgres:12-alpine
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    ports:
+      - '5433:5432'
+    environment:
+      - POSTGRES_USER=asad
+      - POSTGRES_PASSWORD=az11
+      - POSTGRES_DB=miniHotelDB
+
+volumes:
+  db_data:
+    driver: local
