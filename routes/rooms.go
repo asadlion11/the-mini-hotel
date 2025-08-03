@@ -1,7 +1,7 @@
 package routes
 
 import (
-	"github.com/asadlion11/mini-hotel/controllers"
+	"github.com/asadlion11/the-mini-hotel/controllers"
 	"github.com/gin-gonic/gin"
 )
 

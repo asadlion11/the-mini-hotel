@@ -1,8 +1,8 @@
 package main
 
 import (
-	"github.com/asadlion11/mini-hotel/config"
-	"github.com/asadlion11/mini-hotel/routes"
+	"github.com/asadlion11/the-mini-hotel/config"
+	"github.com/asadlion11/the-mini-hotel/routes"
 	"github.com/gin-gonic/gin"
 )
 

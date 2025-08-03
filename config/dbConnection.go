@@ -1,7 +1,7 @@
 package config
 
 import (
-	"github.com/asadlion11/mini-hotel/models"
+	"github.com/asadlion11/the-mini-hotel/models"
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 )

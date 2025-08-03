@@ -3,8 +3,8 @@ package controllers
 import (
 	"net/http"
 
-	"github.com/asadlion11/mini-hotel/config"
-	"github.com/asadlion11/mini-hotel/models"
+	"github.com/asadlion11/the-mini-hotel/config"
+	"github.com/asadlion11/the-mini-hotel/models"
 	"github.com/gin-gonic/gin"
 )
 
